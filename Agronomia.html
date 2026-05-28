@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgroTomate GT</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      color:#333;
+      line-height:1.6;
+    }
+
+    header{
+      background:linear-gradient(90deg,#0b6623,#2e8b57);
+      color:white;
+      padding:30px;
+      text-align:center;
+    }
+
+    nav{
+      background:#14532d;
+      display:flex;
+      justify-content:center;
+      flex-wrap:wrap;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      padding:15px 20px;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      background:#1f7a3d;
+    }
+
+    .hero{
+      background:url('https://images.unsplash.com/photo-1592928302636-c83cf1e1e8b2?auto=format&fit=crop&w=1200&q=80') center/cover;
+      height:400px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color:white;
+    }
+
+    .hero h1{
+      background:rgba(0,0,0,0.6);
+      padding:20px;
+      border-radius:10px;
+      font-size:40px;
+    }
+
+    section{
+      padding:40px;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    h2{
+      color:#0b6623;
+      margin-bottom:20px;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:white;
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 0 10px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:15px;
+      background:#0b6623;
+      color:white;
+      padding:10px 20px;
+      border:none;
+      border-radius:5px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#14532d;
+    }
+
+    .info-box{
+      background:white;
+      padding:25px;
+      border-left:6px solid green;
+      margin-top:20px;
+      border-radius:8px;
+      display:none;
+    }
+
+    footer{
+      background:#0b6623;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    table{
+      width:100%;
+      border-collapse:collapse;
+      margin-top:20px;
+      background:white;
+    }
+
+    table th, table td{
+      border:1px solid #ccc;
+      padding:12px;
+      text-align:center;
+    }
+
+    table th{
+      background:#14532d;
+      color:white;
+    }
+
+    @media(max-width:768px){
+      .hero h1{
+        font-size:28px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>AgroTomate GT</h1>
+  <p>Manejo Integrado de Mosca Blanca en Tomate</p>
+</header>
+
+<nav>
+  <a href="#empresa">Empresa</a>
+  <a href="#problema">Problema</a>
+  <a href="#costos">Costos</a>
+  <a href="#nutricion">Nutrición</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<div class="hero">
+  <h1>Producción Inteligente de Tomate en Guatemala</h1>
+</div>
+
+<section id="empresa">
+  <h2>Sobre Nuestra Empresa</h2>
+
+  <p>
+    Somos una empresa agrícola especializada en el manejo controlado del cultivo de tomate 
+    (<i>Solanum lycopersicum</i>) y en el control integrado de la plaga Mosca Blanca 
+    (<i>Bemisia tabaci</i>).
+  </p>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>Producción</h3>
+      <p>
+        Implementamos sistemas modernos de riego, fertilización y manejo agronómico.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Control de Plagas</h3>
+      <p>
+        Aplicamos métodos físicos, biológicos y químicos para reducir daños.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Sostenibilidad</h3>
+      <p>
+        Buscamos disminuir pérdidas y proteger el medio ambiente.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section id="problema">
+  <h2>Problema Principal: Mosca Blanca</h2>
+
+  <p>
+    La Mosca Blanca (<b>Bemisia tabaci</b>) es una de las plagas más destructivas del tomate.
+    Transmite virus y afecta el rendimiento de la producción.
+  </p>
+
+  <button class="btn" onclick="mostrarInfo()">
+    Ver Más Información
+  </button>
+
+  <div class="info-box" id="info">
+    <h3>Daños Principales</h3>
+    <ul>
+      <li>Amarillamiento de hojas</li>
+      <li>Reducción del tamaño del fruto</li>
+      <li>Disminución del rendimiento</li>
+      <li>Transmisión de virus</li>
+      <li>Pérdidas económicas</li>
+    </ul>
+  </div>
+</section>
+
+<section id="costos">
+  <h2>Costos Aproximados de Producción</h2>
+
+  <table>
+    <tr>
+      <th>Concepto</th>
+      <th>Costo Aproximado</th>
+    </tr>
+
+    <tr>
+      <td>Preparación de suelo</td>
+      <td>Q. 1,500</td>
+    </tr>
+
+    <tr>
+      <td>Semillas</td>
+      <td>Q. 4,000</td>
+    </tr>
+
+    <tr>
+      <td>Fungicidas e insecticidas</td>
+      <td>Q. 3,000</td>
+    </tr>
+
+    <tr>
+      <td>Nutrición y fertilizantes</td>
+      <td>Q. 3,200</td>
+    </tr>
+
+    <tr>
+      <th>Total Inversión</th>
+      <th>Q. 11,700</th>
+    </tr>
+  </table>
+
+</section>
+
+<section id="nutricion">
+  <h2>Nutrición del Cultivo</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>Nitrógeno</h3>
+      <p>Ayuda al desarrollo vegetativo de la planta.</p>
+    </div>
+
+    <div class="card">
+      <h3>Potasio</h3>
+      <p>Mejora el tamaño y calidad del fruto.</p>
+    </div>
+
+    <div class="card">
+      <h3>Calcio</h3>
+      <p>Previene la pudrición apical del tomate.</p>
+    </div>
+
+    <div class="card">
+      <h3>Magnesio</h3>
+      <p>Importante para la fotosíntesis.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+
+  <p><b>Empresa:</b> AgroTomate GT</p>
+  <p><b>Ubicación:</b> Guatemala</p>
+  <p><b>Email:</b> agrotomategt@gmail.com</p>
+  <p><b>Teléfono:</b> +502 5555-5555</p>
+
+  <button class="btn" onclick="saludo()">
+    Solicitar Información
+  </button>
+</section>
+
+<footer>
+  <p>
+    © 2026 AgroTomate GT | Manejo Integrado del Cultivo de Tomate
+  </p>
+</footer>
+
+<script>
+
+  function mostrarInfo(){
+    let info = document.getElementById("info");
+
+    if(info.style.display === "block"){
+      info.style.display = "none";
+    } else {
+      info.style.display = "block";
+    }
+  }
+
+  function saludo(){
+    alert("Gracias por contactarnos. Pronto nos comunicaremos contigo.");
+  }
+
+</script>
+
+</body>
+</html>
